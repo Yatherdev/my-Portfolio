@@ -1527,3 +1527,24 @@ body {
     animation-name: none !important;
   }
 }
+/* Contact divider: the bare <hr> collapsed to a 2px dot inside the centred card */
+.card hr {
+  width: 100%;
+  border: 0;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.form-status {
+  margin-top: 12px;
+  min-height: 18px;
+  font-size: 14px;
+  text-align: center;
+  color: var(--accent-color);
+}
+
+.cure-card .github-link:hover {
+  background: linear-gradient(135deg, #19988c, #0f6f66);
+}

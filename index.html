@@ -4,6 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ahmed Yasser — Portfolio</title>
+  <meta name="description" content="Ahmed Yasser Elsayed, Flutter developer building cross-platform Android and iOS apps with Flutter, Dart, Firebase and Supabase. Projects, CV and contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ahmed Yasser — Flutter Developer">
+  <meta property="og:description" content="Cross-platform Android and iOS apps with Flutter, Dart, Firebase and Supabase. Projects, CV and contact.">
+  <meta property="og:url" content="https://yatherdev.github.io/my-Portfolio/">
+  <meta property="og:image" content="https://yatherdev.github.io/my-Portfolio/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
@@ -12,23 +21,23 @@
 <body>
   <nav class="top-nav">
     <div class="nav-container">
-      <button type="button" class="nav-btn" data-target="home" aria-pressed="true">
-        <i class="fa-solid fa-house"></i>
+      <button type="button" class="nav-btn" data-target="home" aria-pressed="true" aria-label="Home" title="Home">
+        <i class="fa-solid fa-house" aria-hidden="true"></i>
       </button>
-      <button type="button" class="nav-btn" data-target="about">
-        <i class="fa-solid fa-user"></i>
+      <button type="button" class="nav-btn" data-target="about" aria-label="About me" title="About me">
+        <i class="fa-solid fa-user" aria-hidden="true"></i>
       </button>
-      <button type="button" class="nav-btn" data-target="skills">
-        <i class="fa-solid fa-star"></i>
+      <button type="button" class="nav-btn" data-target="skills" aria-label="Skills" title="Skills">
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
       </button>
-      <button type="button" class="nav-btn" data-target="projects">
-        <i class="fa-solid fa-diagram-project"></i>
+      <button type="button" class="nav-btn" data-target="projects" aria-label="Projects" title="Projects">
+        <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
       </button>
-      <button type="button" class="nav-btn" data-target="education">
-        <i class="fa-solid fa-graduation-cap"></i>
+      <button type="button" class="nav-btn" data-target="education" aria-label="Education" title="Education">
+        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
       </button>
-      <button type="button" class="nav-btn" data-target="contact">
-        <i class="fa-solid fa-envelope"></i>
+      <button type="button" class="nav-btn" data-target="contact" aria-label="Contact" title="Contact">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
       </button>
     </div>
   </nav>
@@ -360,11 +369,21 @@
               </div>
             </div>
             <div class="project-card movie-app-card" data-aos="zoom-in" data-aos-delay="100">
-              <img src="assets/movieapp1.jpg" alt="Cubic Timber Trading App" class="project-image">
-              <h4>Movie app </h4>
+              <img src="assets/movieapp1.jpg" alt="Movies and TV shows app" class="project-image">
+              <h4>Movie app</h4>
               <p>A movies and TV shows app that displays ratings, cast, detailed info (including revenue), all powered by an external API. Built with Provider, Firebase, Clean Architecture, and smooth animations.</p>
               <div class="project-button-container">
                 <a href="https://github.com/Yatherdev/movie-app" target="_blank" class="github-link">
+                  <i class="fa-brands fa-github"></i> View on GitHub
+                </a>
+              </div>
+            </div>
+            <div class="project-card cure-card" data-aos="zoom-in" data-aos-delay="400">
+              <img src="assets/cure.jpg" alt="Cure Link healthcare app" class="project-image">
+              <h4>Cure Link — Healthcare App</h4>
+              <p>A patient app for doctors, hospitals and pharmacies: browse doctors and hospitals, book an appointment, chat with a doctor, order medicine with a cart, and read health articles. Flutter, Firebase and BLoC.</p>
+              <div class="project-button-container">
+                <a href="https://github.com/Yatherdev/Cure_Link" target="_blank" rel="noopener noreferrer" class="github-link">
                   <i class="fa-brands fa-github"></i> View on GitHub
                 </a>
               </div>
@@ -387,7 +406,7 @@
             </ul>
           </div>
           <img src="assets/gradpic.jpg" alt="Graduation Photo" class="education-photo">
-          <button id="academicSeeMore" class="btn btn-outline see-more" data-modal="academicModal">See More</button>
+          <button id="academicSeeMore" class="btn btn-outline see-more">See More</button>
         </div>
         <div class="education-card courses-card" data-aos="fade-left" data-aos-delay="200">
           <h3>Courses & Initiatives</h3>
@@ -401,15 +420,15 @@
             </ul>
           </div>
           <img src="assets/ccic.jpg" alt="CCIC Course Certificate" class="education-photo">
-          <button id="coursesSeeMore" class="btn btn-outline see-more" data-modal="coursesModal">See More</button>
+          <button id="coursesSeeMore" class="btn btn-outline see-more">See More</button>
         </div>
       </div>
     </section>
 
     <section id="contact" class="section" aria-label="Contact">
+      <div class="section-title-card" data-aos="fade-up">Contact</div>
       <div class="inner single-col">
         <div class="card">
-          <h2>Contact</h2>
           <div class="contact-links">
             <a href="mailto:Yather.dev@gmail.com" class="contact-icon" aria-label="Email">
               <i class="fa-solid fa-envelope fa-2x"></i>
@@ -417,7 +436,7 @@
             <a href="https://github.com/Yatherdev" target="_blank" rel="noopener noreferrer" class="contact-icon" aria-label="GitHub">
               <i class="fa-brands fa-github fa-2x"></i>
             </a>
-            <a href="https://www.linkedin.com/in/ahmed-yasser" target="_blank" rel="noopener noreferrer" class="contact-icon" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/ahmed-yasser-276423397/" target="_blank" rel="noopener noreferrer" class="contact-icon" aria-label="LinkedIn">
               <i class="fa-brands fa-linkedin fa-2x"></i>
             </a>
           </div>
@@ -433,6 +452,7 @@
               <button class="btn" type="submit">Send message</button>
               <button type="button" class="btn btn-outline" id="openMail">Open mail client</button>
             </div>
+            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>

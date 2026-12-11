@@ -106,8 +106,10 @@ document.addEventListener('DOMContentLoaded', () => {
       if (content.scrollHeight > content.clientHeight) {
         seeMoreBtn.style.display = 'block';
         seeMoreBtn.addEventListener('click', () => {
-          const card = seeMoreBtn.closest('.edu-card');
-          card.classList.add('expanded');
+          const card = seeMoreBtn.closest('.education-card');
+          if (card) {
+            card.classList.add('expanded');
+          }
           content.style.maxHeight = 'none';
           content.style.overflow = 'visible';
           seeMoreBtn.style.display = 'none';
@@ -134,36 +136,22 @@ document.addEventListener('DOMContentLoaded', () => {
     console.warn('Profile image element not found in DOM.');
   }
 
-  // Project image loading with better error handling
-  ['proj1', 'proj2'].forEach(id => {
-    const el = document.getElementById(id);
-    if (el) {
-      const img = new Image();
-      img.src = 'assets/' + id + '.jpg';
-      img.onload = () => {
-        el.innerHTML = '<img src="' + img.src + '" alt="' + id + '" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">';
-      };
-      img.onerror = () => {
-        el.textContent = 'Image ' + id + '.jpg not found. Add it to assets/';
-        el.style.color = '#ccc';
-        console.warn('Project image ' + id + '.jpg failed to load');
-      };
-    } else {
-      console.warn('Project image container ' + id + ' not found in DOM.');
-    }
-  });
-
-  // Contact form handling
+  // Contact form handling: hand the message to the visitor's mail app
   const contactForm = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const formData = {
-        name: contactForm.name.value,
-        email: contactForm.email.value,
-        message: contactForm.message.value
-      };
-      console.log('Form submitted:', formData);
+      const name = contactForm.name.value.trim();
+      const email = contactForm.email.value.trim();
+      const message = contactForm.message.value.trim();
+      const subject = 'Portfolio message from ' + (name || 'a visitor');
+      const body = message + '\n\n' + name + (email ? ' (' + email + ')' : '');
+      if (formStatus) {
+        formStatus.textContent = 'Opening your mail app with this message. If nothing opens, use the email icon above.';
+      }
+      window.location.href = 'mailto:Yather.dev@gmail.com?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   } else {
     console.warn('Contact form not found in DOM.');
