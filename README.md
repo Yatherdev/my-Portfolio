@@ -49,6 +49,25 @@ A business app for timber traders, managing:
 
 ---
 
+### 🛋 Omran — Furniture Ordering & Workshop Management
+A two-app platform for a furniture workshop:
+- Customer app: request work from photos, accept a versioned quote, sign the contract, pay the deposit and track production.  
+- Staff app: orders, quotes, payments, production stages and deliveries on a tablet.  
+- Built with *Flutter, Riverpod, Supabase (Postgres, RLS, Realtime), Arabic RTL*.  
+
+🔗 [Customer app](https://github.com/Yatherdev/omran_customer_app) · [Staff app](https://github.com/Yatherdev/omran_staff_app)  
+
+---
+
+### 🩸 Hayah Plus — Blood Donation App
+A blood donation app that connects donors with the cases that need them:
+- Register as a donor, search by blood type and governorate, send a request with the patient and hospital, and get notified.  
+- Built with *Flutter, Provider, Supabase, Arabic RTL*.  
+
+🔗 [View Source Code](https://github.com/Yatherdev/Hayah-plus)  
+
+---
+
 ### 🕶 VR Phobia Treatment (Graduation Project)
 A VR-based project that helps treat phobias using *Unity* and *Firebase*.  
 Received an *Excellent grade* and recognition from faculty professors.  
